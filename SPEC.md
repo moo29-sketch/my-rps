@@ -65,3 +65,11 @@ Use `unit`, `integration`, and `e2e` pytest markers. Run `.venv/bin/python check
 - **Replay and keyboard:** [record actual replay and Tab/Enter observations]. Not yet manually verified.
 - **Help received:** ChatGPT assisted with the game function, tests, Windows test-process cleanup, and this evidence index. The student reviews, runs checks, plays and observes a round, and performs the GitHub issue/PR/CI steps.
 - **Final GitHub status:** [after pushing SPEC.md update, verify last PR commit CI passes, merge, check issue closes and `main` contains changes].
+
+
+### RPS-001 test revision
+
+- [Revision pull request #3](https://github.com/moo29-sketch/my-rps/pull/3) adds the previously missing [unit and integration tests](tests/test_game.py).
+- The nine rule cases use literal expectations. The Flask check fixes the computer move to Paper and verifies both displayed choices and the loss message for Rock.
+- [GitHub Actions workflow checks](https://github.com/moo29-sketch/my-rps/pull/3/checks) record the automated results for this revision.
+- Student confirmation and keyboard observations remain open in the work record above.
